@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1> Simon say game </h1>
+    <details class="rules-container">
+        <summary>Rules to the game</summary>
+
+        <p>The game board has 4 colored buttons:</p>
+        <ul>
+          <li>🔴 Red</li>
+          <li>🟢 Greenr</li>
+          <li>🟡 Yellow</li>
+          <li>🔵 Blue</li>
+        </ul>
+        
+        <p><b>Start the Game:</b></p>
+        <p>Press “Start” (or click any button, depending on the version).<br>
+            The game flashes one color — this is the first step in the sequence.</p>
+        <p><b>Player’s Turn:</b></p>
+        <p>Click/tap the same color that Simon flashed.</p>
+        <p><b>Next Round:</b></p>
+        <p>Simon now flashes the previous sequence + one new color.<br>
+            You must remember and repeat the full sequence correctly.</p>
+            <p><b>Progress:</b></p>
+            <p>Each round = +1 color added to the sequence.<br>
+                The speed might increase as levels go up.</p>
+                <p><b>Mistake Rule:</b></p>
+                <p>If you click the wrong color, the game:<br>
+                    Plays an error sound or flashes all colors,<br>
+                    Ends your turn (or restarts from level 1).</p>
+                 <p><b>Winning:</b></p>  
+                 <p>The game continues until you make a mistake — or reach the max level (often 20 or more).</p> 
+
+        
+      </details>
+    <h3>Press any key to start the game </h3>
+    <div class="btn-container">
+        <div class="line1">
+            <div class="btn red " type="button" id="red"></div>
+            <div class="btn green " type="button" id="green"></div>
+        </div>
+        <div class="line2">
+            <div class="btn yellow" type="button" id="yellow"></div>
+            <div class="btn blue" type="button" id="blue"></div>
+        </div>
+    </div>
+    <footer>
+        <h4>Developer : <i>NAND KISHOR</i></h4>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
